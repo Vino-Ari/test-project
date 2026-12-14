@@ -31,7 +31,7 @@ public class AggregatorTest {
 
     @Test
     public void testReset() {
-        Aggregator arg = new Aggregator();
+        Aggregator agr = new Aggregator();
         double val = 15;
         agr.addValue(val);
         agr.reset();
