@@ -34,7 +34,7 @@ public class AggregatorTest {
         Aggregator arg = new Aggregator();
         double val = 15;
         agr.addValue(val);
-        arg.reset();
+        agr.reset();
         assertThat(agr.getSum()).isZero();
     }
 }
